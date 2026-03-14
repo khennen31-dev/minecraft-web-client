@@ -36,5 +36,12 @@
     "jest": "^29.7.0",
     "@types/jest": "^29.5.0",
     "ts-jest": "^29.1.0"
-  }
+  }}git clone https://github.com/khennen31-dev/minecraft-web-client.git
+cd minecraft-web-client
+# Copy all the files above into the directory
+git add .
+git commit -m "Initial commit: Web-based Minecraft 1.21.1 client"
+git push origin main
+
+
 }
